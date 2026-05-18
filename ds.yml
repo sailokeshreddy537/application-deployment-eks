@@ -55,7 +55,7 @@ spec:
     spec:
       containers:
       - name: bankapp
-        image: 157125373921.dkr.ecr.ap-south-1.amazonaws.com/bankapp:latest
+        image: 127214182590.dkr.ecr.ap-south-1.amazonaws.com/bankapp:latest
         ports:
         - containerPort: 8080
         env:
